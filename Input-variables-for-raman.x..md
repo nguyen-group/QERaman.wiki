@@ -18,4 +18,4 @@
 * `rs_end` - Ending value of calculated Raman shift in the 1/cm unit. The default value is 0.0 (1/cm).
 * `nrs` - Number of calculated points of Raman shift. The default value is 500.
 * `elaser1` - Laser energies in the eV unit. The default value is 0.1 eV. We can calculate up to 7 laser energy in one calculation, i.e., `elaser1`, `elaser2`, ..., `elaser7`.
-* `/` - End of namelist `\&inputraman`.\\
+* `/` - End of namelist `&inputraman`.
