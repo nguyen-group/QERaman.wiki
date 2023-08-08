@@ -1,4 +1,3 @@
-## Input variables for raman.in
 ### Program: raman.x
 ***
 
