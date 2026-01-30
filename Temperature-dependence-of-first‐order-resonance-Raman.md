@@ -13,26 +13,43 @@ The Raman tensors for (lpl), (llp), and (pll) are given by:
 ```math
 \mathcal{R}^{(lpl)}(\nu) = \sum_\mathbf{k}\sum_{i,m',m}
 \chi\frac{\mathcal{D}_{im'}(\mathbf{k})\mathcal{M}_{m'm}(\mathbf{k},\nu)\mathcal{D}_{mi}(\mathbf{k})}
-{[\Delta E_{m'i}(\mathbf{k})+\hbar\omega(\nu)-E_L][\Delta E_{mi}(\mathbf{k})-E_L]}
+{[\Delta E_{m'i}(\mathbf{k})+\hbar\omega(\nu)-E_L][\Delta E_{mi}(\mathbf{k})-E_L]F}
 +\zeta\frac{\mathcal{D}_{mm'}(\mathbf{k})\mathcal{M}_{im'}(\mathbf{k},\nu)\mathcal{D}_{m'i}(\mathbf{k})}
-{[\Delta E_{m'm}(\mathbf{k})+\hbar\omega(\nu)-E_L][\Delta E_{m'i}(\mathbf{k})-E_L]},
+{[\Delta E_{m'm}(\mathbf{k})+\hbar\omega(\nu)-E_L][\Delta E_{m'i}(\mathbf{k})-E_L]F}
 ```
 ```math
 \mathcal{R}^{(llp)}(\nu) = \sum_\mathbf{k}\sum_{i,m',m}
 \chi\frac{\mathcal{M}_{im'}(\mathbf{k},\nu)\mathcal{D}_{m'm}(\mathbf{k})\mathcal{D}_{mi}(\mathbf{k})}
-{[\Delta E_{mi}(\mathbf{k})-E_L][\Delta E_{m'i}(\mathbf{k})-\hbar\omega(\nu)]}
+{[\Delta E_{mi}(\mathbf{k})-E_L][\Delta E_{m'i}(\mathbf{k})-\hbar\omega(\nu)]F}
 +\zeta\frac{\mathcal{M}_{m'm}(\mathbf{k},\nu)\mathcal{D}_{im}(\mathbf{k})\mathcal{D}_{m'i}(\mathbf{k})}
-{[\Delta E_{m'i}(\mathbf{k})-E_L][\Delta E_{m'm}(\mathbf{k})-\hbar\omega(\nu)]},
+{[\Delta E_{m'i}(\mathbf{k})-E_L][\Delta E_{m'm}(\mathbf{k})-\hbar\omega(\nu)]F}
 ```
 ```math
 \mathcal{R}^{(pll)}(\nu) = \sum_\mathbf{k}\sum_{i,m',m}
 \chi\frac{\mathcal{D}_{im'}(\mathbf{k})\mathcal{D}_{m'm}(\mathbf{k})\mathcal{M}_{ki}(\mathbf{k},\nu)}
-{[\Delta E_{m'i}(\mathbf{k})+\hbar\omega(\nu)-E_L][\Delta E_{mi}(\mathbf{k})+\hbar\omega(\nu)]}
+{[\Delta E_{m'i}(\mathbf{k})+\hbar\omega(\nu)-E_L][\Delta E_{mi}(\mathbf{k})+\hbar\omega(\nu)]F}
 +\zeta\frac{\mathcal{D}_{mm'}(\mathbf{k})\mathcal{D}_{im}(\mathbf{k})\mathcal{M}_{m'i}(\mathbf{k},\nu)}
-{[\Delta E_{m'm}(\mathbf{k})+\hbar\omega(\nu)-E_L][\Delta E_{m'i}(\mathbf{k})+\hbar\omega(\nu)]},
+{[\Delta E_{m'm}(\mathbf{k})+\hbar\omega(\nu)-E_L][\Delta E_{m'i}(\mathbf{k})+\hbar\omega(\nu)]F}
 ```
-where $\Delta E_{mi}= E_m - E_i + i\gamma$ is the energy diﬀerence between two states with a decay forward in time (i.e., $i\gamma$), where $\gamma$ is the finite lifetime of the intermediate states,
+where $\Delta E_{mi}= E_m - E_i + i\gamma$ is the energy diﬀerence between two states with a decay forward in time (i.e., $i\gamma$), where $\gamma$ is the finite lifetime of the excited states, $F=E_L(E_L-\hbar\omega(\nu))$ is a correction factor since Raman intensity in the resonant condition is inversely proportional to the fourth power of the wavelength of the scattered light (i.e. $I_\text{Raman}\propto 1/\omega_L^4$ [Ref. Loudon, Adv. Phys. 13, 423-482 (1964)]), $i$, $m'$, and $m$ are the inital (final) state, intermediate state, and scattered state, $\chi$ and $\zeta$ are the factor for the electron and hole processes, which are difined by
+```math
+\chi =
+  \begin{cases}
+    \sqrt{n_q+1}f_i(1-f_m)(1-f_{m'})       & \quad \text{if } i \neq m \neq m'\\
+    \sqrt{n_q+1}f_i(1-f_m)  & \quad \text{if } m' = m \text{ or } i = m \text{ or } i = m'
+  \end{cases}
+```
+```math
+\zeta =
+  \begin{cases}
+    \sqrt{n_q+1}f_if_m(1-f_{m'})       & \quad \text{if } i \neq m \neq m'\\
+    0  & \quad \text{if } m' = m \text{ or } i = m \text{ or } i = m'
+  \end{cases}
+```
+where $f_i= 1/[e^{(E_i-E_F)/k_BT}+1]$ is the Fermi Dirac distribution of the state $i$, and $n_q = 1/[e^{\hbar\omega(\nu)/k_BT}-1]$ is the Bose Einstein distribution for phonon at mode $\nu$, where $T$ is the temperature, $E_F$ is the Fermi energy, and $k_B$ is the Boltzmann constant.
 
 In the equation of the Raman tensor, the first term can be interpreted in terms of electron-phonon scattering and the second in terms of hole-phonon scattering. 
+
+For $T= 0$ K and $E_F = 0$ for the semiconductor, we have $\chi = 1$ and $\zeta = 0$. Thus, only the electron process contributes to the Raman intensity.
 
 <img width="800" height="" alt="image" src="https://github.com/user-attachments/assets/c041725f-aa8d-4a10-a192-2a65c642e3ad" />
