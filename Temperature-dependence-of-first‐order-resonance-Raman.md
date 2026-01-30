@@ -50,6 +50,11 @@ where $f_i= 1/[e^{(E_i-E_F)/k_BT}+1]$ is the Fermi Dirac distribution of the sta
 
 In the equation of the Raman tensor, the first term can be interpreted in terms of electron-phonon scattering and the second in terms of hole-phonon scattering. 
 
+The total Raman tensor is given by
+```math
+\mathcal{R}(\nu) = \mathcal{R}^{(lpl)}(\nu) + \mathcal{R}^{(llp)}(\nu) + \mathcal{R}^{(pll)}(\nu)
+```
+
 For $T= 0$ K and $E_F = 0$ for the semiconductor, we have $\chi = 1$ and $\zeta = 0$. Thus, only the electron process contributes to the Raman intensity.
 
 <img width="800" height="" alt="image" src="https://github.com/user-attachments/assets/c041725f-aa8d-4a10-a192-2a65c642e3ad" />
