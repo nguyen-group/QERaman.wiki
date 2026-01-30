@@ -1,7 +1,20 @@
-Here, we will focus on the Stokes Raman process, for which a phonon is created. A similar formalism can be applied
-for the anti-Stokes Raman process.
+Here, we will focus on the Stokes Raman process, for which a phonon is created. A similar formalism can be applied to the anti-Stokes Raman process [Ref. Barros and Dresselhaus, PRB 90, 035443 (2014)].
 
-The Raman tensor is given:
+In Stokes Raman, there are three possible time orderings for the electron-photon and electron-phonon interactions, which will relevantly contribute to the Raman scattering intensity. As shown in Figure below, three Raman processes, including:
+- **(lpl)**: photon absorption – phonon emission – photon creation
+- **(llp)**: photon absorption – photon emission – phonon creation
+- **(pll)**: phonon creation – photon absorption – photon emission
+
+For each Raman process, there are contributions from both electron and hole processes. It is noted that the hole process can be interpreted exactly as the electron process, but exchanging the electron for a hole and inverting the sign of the energy.
+
+In most common scenarios, the resonance Raman intensity can be interpreted as arising from a single resonant transition between an occupied and an unoccupied electronic state of the system. In such cases, only the (lpl) process will be relevant for the Raman intensity, and for this reason, it is unnecessary to consider the other two terms. In the case of the molecule interacting with the surface (or doping), the resonance Raman process can involve more than two different electronic states, and thus, all the time-ordered processes need to be taken into account. 
+
+The Raman tensors for (lpl), (llp), and (pll) are given by:
 ```math
-\mathcal{R}(\nu)=\sum_\mathbf{k}\sum_{i,m,m'}\frac{\mathcal{D}_{im'}(\mathbf{k})\mathcal{M}_{m'm}(\mathbf{k},\nu)\mathcal{D}_{mi}(\mathbf{k})}{[E_L-[E_{m'}(\mathbf{k})-E_{i}(\mathbf{k})]-i\gamma-\hbar\omega(\nu)][E_L-[E_{m}(\mathbf{k})-E_{i}(\mathbf{k})]-i\gamma]}+\frac{\mathcal{D}_{im'}(\mathbf{k})\mathcal{M}_{m'm}(\mathbf{k},\nu)\mathcal{D}_{mi}(\mathbf{k})}{[E_L-[E_{m'}(\mathbf{k})-E_{i}(\mathbf{k})]-i\gamma-\hbar\omega(\nu)][E_L-[E_{m}(\mathbf{k})-E_{i}(\mathbf{k})]-i\gamma]}
+\mathcal{R}^{(lpl)}(\nu)=\sum_\mathbf{k}\sum_{i,m,m'}\chi\frac{\mathcal{D}_{im'}(\mathbf{k})\mathcal{M}_{m'm}(\mathbf{k},\nu)\mathcal{D}_{mi}(\mathbf{k})}{[E_L-\Delta E_{im'}(\mathbf{k})-i\gamma-\hbar\omega(\nu)][E_L-\Delta E_{im}(\mathbf{k})-i\gamma]}+\zeta\frac{\mathcal{D}_{mm'}(\mathbf{k})\mathcal{M}_{im'}(\mathbf{k},\nu)\mathcal{D}_{m'i}(\mathbf{k})}{[E_L-\Delta E_{mm'}(\mathbf{k})-i\gamma-\hbar\omega(\nu)][E_L-\Delta E_{m'i}(\mathbf{k})-i\gamma]},
 ```
+
+
+In the equation of the Raman tensor, the first term can be interpreted in terms of electron-phonon scattering and the second in terms of hole-phonon scattering. 
+
+<img width="800" height="" alt="image" src="https://github.com/user-attachments/assets/c041725f-aa8d-4a10-a192-2a65c642e3ad" />
