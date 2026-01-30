@@ -11,7 +11,25 @@ In most common scenarios, the resonance Raman intensity can be interpreted as ar
 
 The Raman tensors for (lpl), (llp), and (pll) are given by:
 ```math
-\mathcal{R}^{(lpl)}(\nu)=\sum_\mathbf{k}\sum_{i,m,m'}\chi\frac{\mathcal{D}_{im'}(\mathbf{k})\mathcal{M}_{m'm}(\mathbf{k},\nu)\mathcal{D}_{mi}(\mathbf{k})}{[E_L-\Delta E_{im'}(\mathbf{k})-i\gamma-\hbar\omega(\nu)][E_L-\Delta E_{im}(\mathbf{k})-i\gamma]}+\zeta\frac{\mathcal{D}_{mm'}(\mathbf{k})\mathcal{M}_{im'}(\mathbf{k},\nu)\mathcal{D}_{m'i}(\mathbf{k})}{[E_L-\Delta E_{mm'}(\mathbf{k})-i\gamma-\hbar\omega(\nu)][E_L-\Delta E_{m'i}(\mathbf{k})-i\gamma]},
+\mathcal{R}^{(lpl)}(\nu) = \sum_\mathbf{k}\sum_{i,m',m}
+\chi\frac{\mathcal{D}_{im'}(\mathbf{k})\mathcal{M}_{m'm}(\mathbf{k},\nu)\mathcal{D}_{mi}(\mathbf{k})}
+{[\Delta E_{m'i}(\mathbf{k})+i\gamma+\hbar\omega(\nu)-E_L][\Delta E_{mi}(\mathbf{k})+i\gamma-E_L]}
++\zeta\frac{\mathcal{D}_{mm'}(\mathbf{k})\mathcal{M}_{im'}(\mathbf{k},\nu)\mathcal{D}_{m'i}(\mathbf{k})}
+{[\Delta E_{m'm}(\mathbf{k})+i\gamma+\hbar\omega(\nu)-E_L][\Delta E_{m'i}(\mathbf{k})+i\gamma-E_L]},
+```
+```math
+\mathcal{R}^{(llp)}(\nu) = \sum_\mathbf{k}\sum_{i,m',m}
+\chi\frac{\mathcal{M}_{im'}(\mathbf{k},\nu)\mathcal{D}_{m'm}(\mathbf{k})\mathcal{D}_{mi}(\mathbf{k})}
+{[\Delta E_{mi}(\mathbf{k})+i\gamma-E_L][\Delta E_{m'i}(\mathbf{k})+i\gamma-\hbar\omega(\nu)]}
++\zeta\frac{\mathcal{M}_{m'm}(\mathbf{k},\nu)\mathcal{D}_{im}(\mathbf{k})\mathcal{D}_{m'i}(\mathbf{k})}
+{[\Delta E_{m'i}(\mathbf{k})+i\gamma-E_L][\Delta E_{m'm}(\mathbf{k})+i\gamma-\hbar\omega(\nu)]},
+```
+```math
+\mathcal{R}^{(pll)}(\nu) = \sum_\mathbf{k}\sum_{i,m',m}
+\chi\frac{\mathcal{D}_{im'}(\mathbf{k})\mathcal{D}_{m'm}(\mathbf{k})\mathcal{M}_{ki}(\mathbf{k},\nu)}
+{[\Delta E_{m'i}(\mathbf{k})+i\gamma+\hbar\omega(\nu)-E_L][\Delta E_{mi}(\mathbf{k})+i\gamma+\hbar\omega(\nu)]}
++\zeta\frac{\mathcal{D}_{mm'}(\mathbf{k})\mathcal{D}_{im}(\mathbf{k})\mathcal{M}_{m'i}(\mathbf{k},\nu)}
+{[\Delta E_{m'm}(\mathbf{k})+i\gamma+\hbar\omega(\nu)-E_L][\Delta E_{m'i}(\mathbf{k})+i\gamma+\hbar\omega(\nu)]},
 ```
 
 
